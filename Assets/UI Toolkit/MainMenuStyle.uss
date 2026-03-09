@@ -1,0 +1,50 @@
+:root {
+}
+
+.main-menu-button {
+    width: 450px;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    font-size: 40px;
+    color: rgb(230, 230, 230);
+    border-left-color: rgb(230, 230, 230);
+    border-right-color: rgb(230, 230, 230);
+    border-top-color: rgb(230, 230, 230);
+    border-bottom-color: rgb(230, 230, 230);
+    border-top-width: 5px;
+    border-right-width: 5px;
+    border-bottom-width: 5px;
+    border-left-width: 5px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    text-shadow: 2px 2px 0 rgb(0, 0, 0);
+}
+
+.settings-button {
+    background-color: rgb(220, 49, 50);
+}
+
+.settings-button:hover {
+    background-color: rgb(155, 62, 62);
+}
+
+.achievements-button {
+    background-color: rgb(0, 0, 128);
+}
+
+.achievements-button:hover {
+    background-color: rgb(54, 67, 107);
+}
+
+.plays-button {
+    background-color: rgb(13, 91, 13);
+}
+
+.plays-button:hover {
+    -unity-background-image-tint-color: rgb(56, 56, 56);
+    background-color: rgb(0, 250, 154);
+}

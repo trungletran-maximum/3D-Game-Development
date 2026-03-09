@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/VictoryStyle.uss?fileID=7433441132597879392&amp;guid=64a3a7880e6dbe54b80694190c5d580d&amp;type=3#VictoryStyle"/>
+    <ui:VisualElement name="Victory" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI/victory.jpg?fileID=2800000&amp;guid=eb21b6d9f3bcbe241ba84a04efe1263a&amp;type=3#victory&quot;); justify-content: flex-end;">
+        <ui:VisualElement name="VictoryContainer" style="flex-grow: 0; width: 564px; height: 292px; align-self: center; justify-content: space-around; align-items: stretch; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; font-size: 40px; color: rgb(229, 229, 229);">
+            <ui:Button text="MainMenu" name="MainMenu" class="mainmen-button" style="height: 84px; width: 452px; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; background-color: rgb(255, 235, 4); color: rgb(255, 255, 255);"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

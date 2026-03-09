@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3860270471397287381
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 44.229763
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.08
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 6.1267138
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0747dd25d90894afd85cbbd600e94320, type: 2}
+    - target: {fileID: 919132149155446097, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      propertyPath: m_Name
+      value: CrystalHealItem
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4447813505823701305}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6291118462421348982}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1997952201248969486}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2458191445582234415}
+  m_SourcePrefab: {fileID: 100100000, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+--- !u!1 &4130652272962934916 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: dd7028f27d1d4524f8624c129112b51f, type: 3}
+  m_PrefabInstance: {fileID: 3860270471397287381}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &4447813505823701305
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4130652272962934916}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.1752175, y: 3.7226055, z: 0.66675293}
+  m_Center: {x: -0.16294521, y: 0.08102965, z: -0.36181885}
+--- !u!114 &6291118462421348982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4130652272962934916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db3310e837f3b429898c724dc515db0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealPickup
+  healPercent: 0.5
+--- !u!114 &1997952201248969486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4130652272962934916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58593964d7f404019b88c15697ce54da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealItemGlow
+  glowColor: {r: 0, g: 1, b: 0, a: 1}
+  minIntensity: 1
+  maxIntensity: 3
+  pulseSpeed: 3
+--- !u!114 &2458191445582234415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4130652272962934916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea4abf374279143da8b4af2508bf6aae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatUpDown
+  height: 0.5
+  speed: 2

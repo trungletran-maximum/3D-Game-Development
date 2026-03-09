@@ -1,0 +1,14 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuStyle.uss?fileID=7433441132597879392&amp;guid=92b4a8225735d934cbb156d8764420ac&amp;type=3#MainMenuStyle"/>
+    <ui:VisualElement name="Backgourd" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI/backgournd.png?fileID=2800000&amp;guid=16c53d6dee1c71440857884a9e73201b&amp;type=3#backgournd&quot;); justify-content: center; align-items: center;">
+        <ui:VisualElement name="MainMenucontainer" style="flex-grow: 0; width: 800px; height: 800px; background-color: rgba(0, 0, 0, 0.9); border-left-color: rgba(230, 230, 230, 0.59); border-right-color: rgba(230, 230, 230, 0.59); border-top-color: rgba(230, 230, 230, 0.59); border-bottom-color: rgba(230, 230, 230, 0.59); border-top-width: 5px; border-right-width: 5px; border-bottom-width: 5px; border-left-width: 5px; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; padding-top: 20px; padding-right: 20px; padding-bottom: 20px; padding-left: 20px;">
+            <ui:Label text="Main Menu" name="MainMenuHeaderLable" style="font-size: 70px; color: rgb(229, 229, 229); -unity-font-style: bold; -unity-text-align: upper-center;"/>
+            <ui:VisualElement name="VisualElement" style="flex-grow: 0; background-color: rgb(32, 32, 32); margin-top: 10px; height: 0; flex-direction: column;"/>
+            <ui:VisualElement name="Buttoncontainer" style="flex-grow: 1; justify-content: center; align-items: center;">
+                <ui:Button text="Settings" name="SettingButton" class="main-menu-button settings-button"/>
+                <ui:Button text="Achievements" name="AchievementsButton" class="main-menu-button achievements-button"/>
+                <ui:Button text="play" name="PLayButton" class="main-menu-button plays-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
